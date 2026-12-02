@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T06:40:40.965Z",
+  "generated_at": "2026-12-02T06:40:21.315Z",
   "repo": "austenstone/actions-external-cron",
   "window": {
     "start": "2026-08-19T22:00:00.000Z",
-    "end": "2026-12-01T06:00:00.000Z",
-    "slots": 2481
+    "end": "2026-12-02T06:00:00.000Z",
+    "slots": 2505
   },
   "sources": [
     {
       "source": "github-schedule",
-      "runs": 2430,
+      "runs": 2454,
       "confident": true,
-      "reliability": 0.9713825070536074,
+      "reliability": 0.9716566866267465,
       "p50_ms": 473000,
       "p90_ms": 913000,
       "worst_ms": 1799000,
@@ -12166,6 +12166,126 @@
         {
           "slot": "2026-12-01T06:00:00.000Z",
           "drift_ms": 768000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T07:00:00.000Z",
+          "drift_ms": 809000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T08:00:00.000Z",
+          "drift_ms": 602000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T09:00:00.000Z",
+          "drift_ms": 491000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T10:00:00.000Z",
+          "drift_ms": 439000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T11:00:00.000Z",
+          "drift_ms": 402000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T12:00:00.000Z",
+          "drift_ms": 642000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T13:00:00.000Z",
+          "drift_ms": 516000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T14:00:00.000Z",
+          "drift_ms": 429000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T15:00:00.000Z",
+          "drift_ms": 443000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T16:00:00.000Z",
+          "drift_ms": 465000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T17:00:00.000Z",
+          "drift_ms": 428000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T18:00:00.000Z",
+          "drift_ms": 584000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T19:00:00.000Z",
+          "drift_ms": 369000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T20:00:00.000Z",
+          "drift_ms": 453000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T21:00:00.000Z",
+          "drift_ms": 413000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T22:00:00.000Z",
+          "drift_ms": 437000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-01T23:00:00.000Z",
+          "drift_ms": 394000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T00:00:00.000Z",
+          "drift_ms": 1015000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T01:00:00.000Z",
+          "drift_ms": 1063000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T02:00:00.000Z",
+          "drift_ms": 654000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T03:00:00.000Z",
+          "drift_ms": 518000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T04:00:00.000Z",
+          "drift_ms": 503000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T05:00:00.000Z",
+          "drift_ms": 419000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-02T06:00:00.000Z",
+          "drift_ms": 760000,
           "conclusion": "success"
         }
       ]
