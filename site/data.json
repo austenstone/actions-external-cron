@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T06:36:06.597Z",
+  "generated_at": "2026-12-16T06:26:40.362Z",
   "repo": "austenstone/actions-external-cron",
   "window": {
     "start": "2026-08-19T22:00:00.000Z",
-    "end": "2026-12-15T06:00:00.000Z",
-    "slots": 2817
+    "end": "2026-12-16T06:00:00.000Z",
+    "slots": 2841
   },
   "sources": [
     {
       "source": "github-schedule",
-      "runs": 2766,
+      "runs": 2790,
       "confident": true,
-      "reliability": 0.9747958821441249,
-      "p50_ms": 463000,
+      "reliability": 0.975008799718409,
+      "p50_ms": 462000,
       "p90_ms": 890000,
       "worst_ms": 1799000,
       "failed": 1,
@@ -13846,6 +13846,126 @@
         {
           "slot": "2026-12-15T06:00:00.000Z",
           "drift_ms": 658000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T07:00:00.000Z",
+          "drift_ms": 484000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T08:00:00.000Z",
+          "drift_ms": 507000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T09:00:00.000Z",
+          "drift_ms": 448000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T10:00:00.000Z",
+          "drift_ms": 368000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T11:00:00.000Z",
+          "drift_ms": 353000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T12:00:00.000Z",
+          "drift_ms": 529000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T13:00:00.000Z",
+          "drift_ms": 385000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T14:00:00.000Z",
+          "drift_ms": 378000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T15:00:00.000Z",
+          "drift_ms": 357000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T16:00:00.000Z",
+          "drift_ms": 456000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T17:00:00.000Z",
+          "drift_ms": 271000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T18:00:00.000Z",
+          "drift_ms": 487000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T19:00:00.000Z",
+          "drift_ms": 331000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T20:00:00.000Z",
+          "drift_ms": 396000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T21:00:00.000Z",
+          "drift_ms": 355000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T22:00:00.000Z",
+          "drift_ms": 342000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-15T23:00:00.000Z",
+          "drift_ms": 343000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T00:00:00.000Z",
+          "drift_ms": 929000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T01:00:00.000Z",
+          "drift_ms": 306000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T02:00:00.000Z",
+          "drift_ms": 393000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T03:00:00.000Z",
+          "drift_ms": 330000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T04:00:00.000Z",
+          "drift_ms": 343000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T05:00:00.000Z",
+          "drift_ms": 281000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T06:00:00.000Z",
+          "drift_ms": 457000,
           "conclusion": "success"
         }
       ]
