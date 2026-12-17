@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T06:26:40.362Z",
+  "generated_at": "2026-12-17T06:27:46.251Z",
   "repo": "austenstone/actions-external-cron",
   "window": {
     "start": "2026-08-19T22:00:00.000Z",
-    "end": "2026-12-16T06:00:00.000Z",
-    "slots": 2841
+    "end": "2026-12-17T06:00:00.000Z",
+    "slots": 2865
   },
   "sources": [
     {
       "source": "github-schedule",
-      "runs": 2790,
+      "runs": 2814,
       "confident": true,
-      "reliability": 0.975008799718409,
-      "p50_ms": 462000,
-      "p90_ms": 890000,
+      "reliability": 0.97521815008726,
+      "p50_ms": 461000,
+      "p90_ms": 887000,
       "worst_ms": 1799000,
       "failed": 1,
       "is_control": true,
@@ -13966,6 +13966,126 @@
         {
           "slot": "2026-12-16T06:00:00.000Z",
           "drift_ms": 457000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T07:00:00.000Z",
+          "drift_ms": 351000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T08:00:00.000Z",
+          "drift_ms": 484000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T09:00:00.000Z",
+          "drift_ms": 354000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T10:00:00.000Z",
+          "drift_ms": 314000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T11:00:00.000Z",
+          "drift_ms": 300000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T12:00:00.000Z",
+          "drift_ms": 412000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T13:00:00.000Z",
+          "drift_ms": 286000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T14:00:00.000Z",
+          "drift_ms": 325000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T15:00:00.000Z",
+          "drift_ms": 275000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T16:00:00.000Z",
+          "drift_ms": 259000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T17:00:00.000Z",
+          "drift_ms": 233000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T18:00:00.000Z",
+          "drift_ms": 361000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T19:00:00.000Z",
+          "drift_ms": 243000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T20:00:00.000Z",
+          "drift_ms": 286000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T21:00:00.000Z",
+          "drift_ms": 289000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T22:00:00.000Z",
+          "drift_ms": 282000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-16T23:00:00.000Z",
+          "drift_ms": 230000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T00:00:00.000Z",
+          "drift_ms": 688000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T01:00:00.000Z",
+          "drift_ms": 314000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T02:00:00.000Z",
+          "drift_ms": 393000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T03:00:00.000Z",
+          "drift_ms": 346000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T04:00:00.000Z",
+          "drift_ms": 355000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T05:00:00.000Z",
+          "drift_ms": 286000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-17T06:00:00.000Z",
+          "drift_ms": 498000,
           "conclusion": "success"
         }
       ]
