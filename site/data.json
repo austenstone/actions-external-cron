@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T06:29:46.615Z",
+  "generated_at": "2027-01-01T06:29:32.939Z",
   "repo": "austenstone/actions-external-cron",
   "window": {
     "start": "2026-08-19T22:00:00.000Z",
-    "end": "2026-12-31T06:00:00.000Z",
-    "slots": 3201
+    "end": "2027-01-01T06:00:00.000Z",
+    "slots": 3225
   },
   "sources": [
     {
       "source": "github-schedule",
-      "runs": 3146,
+      "runs": 3156,
       "confident": true,
-      "reliability": 0.9765698219306467,
-      "p50_ms": 443000,
-      "p90_ms": 857000,
+      "reliability": 0.9724031007751938,
+      "p50_ms": 441000,
+      "p90_ms": 855000,
       "worst_ms": 1799000,
       "failed": 1,
       "is_control": true,
@@ -4991,76 +4991,6 @@
         {
           "slot": "2026-10-01T19:00:00.000Z",
           "drift_ms": 438000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T00:00:00.000Z",
-          "drift_ms": 1481000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T01:00:00.000Z",
-          "drift_ms": 1541000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T02:00:00.000Z",
-          "drift_ms": 1001000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T03:00:00.000Z",
-          "drift_ms": 645000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T04:00:00.000Z",
-          "drift_ms": 607000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T05:00:00.000Z",
-          "drift_ms": 528000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T06:00:00.000Z",
-          "drift_ms": 890000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T07:00:00.000Z",
-          "drift_ms": 895000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T08:00:00.000Z",
-          "drift_ms": 703000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T09:00:00.000Z",
-          "drift_ms": 567000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T10:00:00.000Z",
-          "drift_ms": 511000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T11:00:00.000Z",
-          "drift_ms": 477000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T12:00:00.000Z",
-          "drift_ms": 822000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T13:00:00.000Z",
-          "drift_ms": 562000,
           "conclusion": "success"
         },
         {
@@ -15746,6 +15676,126 @@
         {
           "slot": "2026-12-31T06:00:00.000Z",
           "drift_ms": 490000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T07:00:00.000Z",
+          "drift_ms": 320000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T08:00:00.000Z",
+          "drift_ms": 376000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T09:00:00.000Z",
+          "drift_ms": 326000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T10:00:00.000Z",
+          "drift_ms": 294000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T11:00:00.000Z",
+          "drift_ms": 249000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T12:00:00.000Z",
+          "drift_ms": 409000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T13:00:00.000Z",
+          "drift_ms": 270000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T14:00:00.000Z",
+          "drift_ms": 284000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T15:00:00.000Z",
+          "drift_ms": 266000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T16:00:00.000Z",
+          "drift_ms": 335000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T17:00:00.000Z",
+          "drift_ms": 254000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T18:00:00.000Z",
+          "drift_ms": 332000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T19:00:00.000Z",
+          "drift_ms": 236000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T20:00:00.000Z",
+          "drift_ms": 272000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T21:00:00.000Z",
+          "drift_ms": 259000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T22:00:00.000Z",
+          "drift_ms": 252000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2026-12-31T23:00:00.000Z",
+          "drift_ms": 261000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T00:00:00.000Z",
+          "drift_ms": 856000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T01:00:00.000Z",
+          "drift_ms": 302000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T02:00:00.000Z",
+          "drift_ms": 420000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T03:00:00.000Z",
+          "drift_ms": 369000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T04:00:00.000Z",
+          "drift_ms": 347000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T05:00:00.000Z",
+          "drift_ms": 327000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T06:00:00.000Z",
+          "drift_ms": 526000,
           "conclusion": "success"
         }
       ]
