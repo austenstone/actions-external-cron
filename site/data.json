@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-01T06:29:32.939Z",
+  "generated_at": "2027-01-02T06:26:21.440Z",
   "repo": "austenstone/actions-external-cron",
   "window": {
     "start": "2026-08-19T22:00:00.000Z",
-    "end": "2027-01-01T06:00:00.000Z",
-    "slots": 3225
+    "end": "2027-01-02T06:00:00.000Z",
+    "slots": 3249
   },
   "sources": [
     {
       "source": "github-schedule",
-      "runs": 3156,
+      "runs": 3163,
       "confident": true,
-      "reliability": 0.9724031007751938,
-      "p50_ms": 441000,
-      "p90_ms": 855000,
+      "reliability": 0.9673745767928593,
+      "p50_ms": 440000,
+      "p90_ms": 852000,
       "worst_ms": 1799000,
       "failed": 1,
       "is_control": true,
@@ -4991,91 +4991,6 @@
         {
           "slot": "2026-10-01T19:00:00.000Z",
           "drift_ms": 438000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T14:00:00.000Z",
-          "drift_ms": 566000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T15:00:00.000Z",
-          "drift_ms": 518000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T16:00:00.000Z",
-          "drift_ms": 521000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T17:00:00.000Z",
-          "drift_ms": 473000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T18:00:00.000Z",
-          "drift_ms": 681000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T19:00:00.000Z",
-          "drift_ms": 427000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T20:00:00.000Z",
-          "drift_ms": 510000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T21:00:00.000Z",
-          "drift_ms": 470000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T22:00:00.000Z",
-          "drift_ms": 477000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-02T23:00:00.000Z",
-          "drift_ms": 442000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T00:00:00.000Z",
-          "drift_ms": 1343000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T01:00:00.000Z",
-          "drift_ms": 1307000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T02:00:00.000Z",
-          "drift_ms": 749000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T03:00:00.000Z",
-          "drift_ms": 1178000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T04:00:00.000Z",
-          "drift_ms": 859000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T05:00:00.000Z",
-          "drift_ms": 477000,
-          "conclusion": "success"
-        },
-        {
-          "slot": "2026-10-03T06:00:00.000Z",
-          "drift_ms": 983000,
           "conclusion": "success"
         },
         {
@@ -15796,6 +15711,126 @@
         {
           "slot": "2027-01-01T06:00:00.000Z",
           "drift_ms": 526000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T07:00:00.000Z",
+          "drift_ms": 321000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T08:00:00.000Z",
+          "drift_ms": 374000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T09:00:00.000Z",
+          "drift_ms": 347000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T10:00:00.000Z",
+          "drift_ms": 279000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T11:00:00.000Z",
+          "drift_ms": 246000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T12:00:00.000Z",
+          "drift_ms": 405000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T13:00:00.000Z",
+          "drift_ms": 261000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T14:00:00.000Z",
+          "drift_ms": 299000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T15:00:00.000Z",
+          "drift_ms": 259000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T16:00:00.000Z",
+          "drift_ms": 305000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T17:00:00.000Z",
+          "drift_ms": 249000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T18:00:00.000Z",
+          "drift_ms": 326000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T19:00:00.000Z",
+          "drift_ms": 221000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T20:00:00.000Z",
+          "drift_ms": 278000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T21:00:00.000Z",
+          "drift_ms": 231000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T22:00:00.000Z",
+          "drift_ms": 250000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-01T23:00:00.000Z",
+          "drift_ms": 257000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T00:00:00.000Z",
+          "drift_ms": 688000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T01:00:00.000Z",
+          "drift_ms": 298000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T02:00:00.000Z",
+          "drift_ms": 366000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T03:00:00.000Z",
+          "drift_ms": 330000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T04:00:00.000Z",
+          "drift_ms": 333000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T05:00:00.000Z",
+          "drift_ms": 261000,
+          "conclusion": "success"
+        },
+        {
+          "slot": "2027-01-02T06:00:00.000Z",
+          "drift_ms": 435000,
           "conclusion": "success"
         }
       ]
